@@ -22,6 +22,17 @@ be used to obtain physical CT values.
 ## OBSERVATIONS:
 
 ## OUTPUT:
+## ORIGINAL SYNTHETIC CT-LIKE IMAGE
+<img width="431" height="322" alt="image" src="https://github.com/user-attachments/assets/b0fae49d-4590-4c62-97f0-a7f47ab11034" />
+
+## WINDOWED IMAGE
+<img width="422" height="309" alt="image" src="https://github.com/user-attachments/assets/f26b41c4-92d1-4d35-baf7-95830d3b32a4" />
+
+## SELECTED REGION OF INTEREST
+<img width="406" height="316" alt="image" src="https://github.com/user-attachments/assets/a3a0211d-c314-4f50-94a8-4573dc83182c" />
+
+## INTENSITY DISTRIBUTION WITHIN ROI
+<img width="617" height="312" alt="image" src="https://github.com/user-attachments/assets/74ed1b23-454f-46b6-9e51-3d69ae3aef88" />
 
 ## RESULT:
 The experiment was performed successfully using MATLAB. The input was processed according to the stated method and the expected biomedical output was obtained.

@@ -23,6 +23,17 @@ Biomedical classification uses measured features to predict predefined classes. 
 ## OBSERVATIONS:
 
 ## OUTPUT:
+## CONFUSION MATRIX
+<img width="515" height="411" alt="image" src="https://github.com/user-attachments/assets/618fb5b3-5e30-4760-a34f-ab9e501e60e0" />
+
+## CLASSIFICATION TREE VIEWER
+<img width="1042" height="362" alt="image" src="https://github.com/user-attachments/assets/cb1577f4-bf49-4555-bedb-50467881f8eb" />
+
+## DECISION TREE CLASSIFICATION
+<img width="502" height="408" alt="image" src="https://github.com/user-attachments/assets/2a49ab19-7190-401e-b2ae-e75a460a5780" />
+
+## BIOMEDICAL FEATURE DISTRIBUTIONS
+<img width="513" height="412" alt="image" src="https://github.com/user-attachments/assets/76813af0-9ae2-4261-b43d-1630ed260ac6" />
 
 ## RESULT:
 The experiment was performed successfully using MATLAB. The input was processed according to the stated method and the expected biomedical output was obtained.

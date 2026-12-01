@@ -28,3 +28,20 @@ Thresholding separates pixels by intensity. Region growing begins from a seed pi
 5. Seed point = (165, 110)
 
 ## OUTPUT:
+## SIMULATED GRAYSCALE BRAIN IMAGE
+<img width="503" height="410" alt="image" src="https://github.com/user-attachments/assets/4021b99c-37a3-4958-a721-51c456f3a0ce" />
+
+## THRESHOLD SEGMENTATION
+<img width="519" height="411" alt="image" src="https://github.com/user-attachments/assets/a2e3365b-4a47-4eda-833f-8a36956fa40b" />
+
+## REGION GROWING
+<img width="491" height="410" alt="image" src="https://github.com/user-attachments/assets/8f327ff4-0571-4b30-ac90-e33ab44d9955" />
+
+## SEGMENTATION COMPARISON
+<img width="520" height="301" alt="image" src="https://github.com/user-attachments/assets/27416205-bf2a-4df7-b8a4-8cfb469f4369" />
+
+## SEGMENTATION OVERLAY
+<img width="486" height="410" alt="image" src="https://github.com/user-attachments/assets/01965302-078c-4a0c-b500-a7b11bbf17e1" />
+
+## RESULT
+The experiment was performed successfully using MATLAB. The input was processed according to the stated method and the expected biomedical output was obtained.
